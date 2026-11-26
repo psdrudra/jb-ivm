@@ -4,8 +4,8 @@
 <style>
 
 *{box-sizing:border-box;margin:0;padding:0}
-:root{color-scheme:light dark;--bg:#e9f3f7;--surface:#ffffff;--text:#17323c;--dim:#5f7680;--border:#d7e6ec;--accent:#155e6b}
-@media (prefers-color-scheme:dark){:root{--bg:#0d1b20;--surface:#16262c;--text:#eef6f8;--dim:#9db4bc;--border:#26414a;--accent:#4cc3d6}}
+:root{color-scheme:light dark;--bg:#efe9fb;--surface:#ffffff;--text:#2b2145;--dim:#7c739e;--border:#e2d9f7;--accent:#7c3aed}
+@media (prefers-color-scheme:dark){:root{--bg:#17102b;--surface:#241a40;--text:#f2edff;--dim:#b3a8d9;--border:#3d2f66;--accent:#a78bfa}}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
 button{cursor:pointer;font-family:inherit}
 input,select,textarea{font-family:inherit}
@@ -15,8 +15,8 @@ input,select,textarea{font-family:inherit}
 @keyframes floatUp{0%{transform:translateY(0) scale(1);opacity:0}10%{opacity:.9}100%{transform:translateY(-110vh) scale(.6);opacity:0}}
 @keyframes successFlash{0%{filter:brightness(1)}30%{filter:brightness(2.2) saturate(1.4)}100%{filter:brightness(1.35)}}
 /* ---------- Lantern login ---------- */
-.night{min-height:100vh;position:relative;overflow:hidden;background:#0b1026;color:#fff;display:flex;align-items:center;justify-content:center;padding:24px 0}
-.night-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% -10%,#7c2d12 0%,#1e1b4b 42%,#0b1026 78%)}
+.night{min-height:100vh;position:relative;overflow:hidden;background:#150a2e;color:#fff;display:flex;align-items:center;justify-content:center;padding:24px 0}
+.night-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% -10%,#6d28d9 0%,#2e1065 42%,#150a2e 78%)}
 .stars{position:absolute;inset:0;opacity:.7}
 .stars span{position:absolute;border-radius:9999px;background:#fff}
 .embers{position:absolute;inset:0;pointer-events:none}
@@ -35,38 +35,38 @@ input,select,textarea{font-family:inherit}
 .lan-tassels{display:flex;gap:4px;margin-top:2px}
 .lan-tassels i{width:2px;height:12px;background:rgba(239,68,68,.8);display:block}
 .login-title{text-align:center;margin-top:12px}
-.login-title h1{font-size:22px;font-weight:800;color:#fef3c7;text-shadow:0 0 24px rgba(251,191,36,.65);line-height:1.25}
+.login-title h1{font-size:22px;font-weight:800;color:#ede9fe;text-shadow:0 0 24px rgba(167,139,250,.8);line-height:1.25}
 @media(min-width:640px){.login-title h1{font-size:26px}}
-.login-title p{font-size:13px;color:rgba(253,230,138,.85);margin-top:4px}
-.glass{width:100%;max-width:380px;margin:16px auto 0;border-radius:24px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:16px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.login-title p{font-size:13px;color:rgba(221,214,254,.85);margin-top:4px}
+.glass{width:100%;max-width:380px;margin:16px auto 0;border-radius:24px;border:1px solid rgba(196,181,253,.35);background:rgba(255,255,255,.08);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:16px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 .tabs{display:flex;gap:6px;flex-wrap:wrap}
-.tabs button{flex:1;border:0;border-radius:9999px;padding:8px;font-size:12px;font-weight:700;white-space:nowrap;background:rgba(255,255,255,.1);color:rgba(255,255,255,.8)}
-.tabs button.on{background:#fbbf24;color:#451a03;box-shadow:0 0 18px rgba(251,191,36,.6)}
+.tabs button{flex:1;border:0;border-radius:9999px;padding:8px;font-size:12px;font-weight:700;white-space:nowrap;background:rgba(255,255,255,.1);color:rgba(255,255,255,.8);transition:background .2s ease,transform .2s ease}
+.tabs button.on{background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;box-shadow:0 0 18px rgba(139,92,246,.65)}
 .msg-ok{margin-top:16px;border-radius:12px;background:rgba(52,211,153,.2);border:1px solid rgba(110,231,183,.4);color:#d1fae5;padding:10px 14px;font-size:13px;font-weight:500}
 .msg-err{margin-top:16px;border-radius:12px;background:rgba(239,68,68,.2);border:1px solid rgba(252,165,165,.4);color:#fee2e2;padding:10px 14px;font-size:13px}
 .lform{margin-top:16px;display:flex;flex-direction:column;gap:14px}
-.lbl{display:block;font-size:12px;font-weight:600;color:rgba(253,230,138,.9);margin-bottom:6px;letter-spacing:.02em}
+.lbl{display:block;font-size:12px;font-weight:600;color:rgba(221,214,254,.92);margin-bottom:6px;letter-spacing:.02em}
 .inp{width:100%;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);padding:12px 16px;font-size:15px;color:#fff;outline:none}
 .inp::placeholder{color:rgba(255,255,255,.5)}
-.inp:focus{border-color:#fbbf24;background:rgba(255,255,255,.15)}
+.inp:focus{border-color:#a78bfa;background:rgba(255,255,255,.15)}
 .pw-wrap{position:relative}
 .pw-toggle{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;font-size:12px;background:rgba(255,255,255,.15);color:#fff;border-radius:9999px;padding:4px 10px}
-.btn-primary{width:100%;border:0;border-radius:12px;background:linear-gradient(to right,#f59e0b,#dc2626);color:#fff;padding:14px;font-weight:800;font-size:16px;box-shadow:0 0 24px rgba(245,158,11,.55)}
+.btn-primary{width:100%;border:0;border-radius:12px;background:linear-gradient(to right,#8b5cf6,#6d28d9);color:#fff;padding:14px;font-weight:800;font-size:16px;box-shadow:0 0 24px rgba(139,92,246,.55)}
 .btn-primary:disabled{opacity:.6}
-.btn-amber{width:100%;border:0;border-radius:12px;background:#f59e0b;color:#451a03;padding:12px;font-weight:800;font-size:15px}
+.btn-amber{width:100%;border:0;border-radius:12px;background:#a78bfa;color:#2e1065;padding:12px;font-weight:800;font-size:15px}
 .btn-amber:disabled{opacity:.6}
 .btn-gmail{width:100%;border:0;border-radius:12px;background:#fff;color:#1f2937;padding:12px;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px}
 .btn-gmail-big{padding:14px;font-weight:800}
 .divider{display:flex;align-items:center;gap:12px;color:rgba(255,255,255,.5);font-size:11px}
 .divider span{flex:1;height:1px;background:rgba(255,255,255,.15)}
 .link-row{display:flex;justify-content:space-between;font-size:12px}
-.linklike{background:none;border:0;color:#fcd34d;text-decoration:underline;font-size:12px;padding:0}
+.linklike{background:none;border:0;color:#c4b5fd;text-decoration:underline;font-size:12px;padding:0}
 .small-note{text-align:center;font-size:12px;color:rgba(255,255,255,.6)}
 .small-note .linklike{font-weight:700}
 .fineprint{text-align:center;font-size:11px;color:rgba(255,255,255,.4);margin:16px auto 0;max-width:100%;line-height:1.6}
 .fineprint2{font-size:11px;color:rgba(255,255,255,.5);text-align:center;line-height:1.6}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.found-id{border-radius:12px;background:rgba(251,191,36,.2);border:1px solid rgba(252,211,77,.5);padding:16px;text-align:center}
+.found-id{border-radius:12px;background:rgba(139,92,246,.22);border:1px solid rgba(196,181,253,.55);padding:16px;text-align:center}
 .found-id .uid{font-size:22px;font-weight:800;font-family:ui-monospace,monospace;margin-top:4px}
 .gmail-hero{text-align:center;padding:4px 0}
 .gmail-hero .big{font-size:42px}
@@ -75,14 +75,14 @@ input,select,textarea{font-family:inherit}
 .success-screen{animation:successFlash 1.1s ease forwards}
 /* ---------- Inventory app ---------- */
 /* ---------- App shell: sidebar layout (reference design) ---------- */
-.app{display:flex;align-items:stretch;min-height:100dvh;background:linear-gradient(165deg,#cfe7f1 0%,#e9f4f9 46%,#d9ecf3 100%)}
-@media (prefers-color-scheme:dark){.app{background:linear-gradient(165deg,#0a171c 0%,#0d1b20 55%,#0a1a20 100%)}}
+.app{display:flex;align-items:stretch;min-height:100dvh;background:linear-gradient(165deg,#ddd0fb 0%,#f0eafd 46%,#e2d6fc 100%)}
+@media (prefers-color-scheme:dark){.app{background:linear-gradient(165deg,#120b24 0%,#17102b 55%,#140c28 100%)}}
 .sidebar{display:none}
-@media(min-width:640px){.sidebar{display:flex;flex-direction:column;width:76px;flex-shrink:0;position:sticky;top:0;height:100dvh;background:linear-gradient(180deg,#175d6b 0%,#114653 58%,#0d3a47 100%);color:#fff;padding:20px 12px;z-index:30}}
+@media(min-width:640px){.sidebar{display:flex;flex-direction:column;width:76px;flex-shrink:0;position:sticky;top:0;height:100dvh;background:linear-gradient(180deg,#9d6bf5 0%,#7c3aed 58%,#5b21b6 100%);color:#fff;padding:20px 12px;z-index:30}}
 @media(min-width:1024px){.sidebar{width:248px;padding:20px 16px}}
 .sb-profile{display:flex;flex-direction:column;align-items:center;text-align:center}
 @media(min-width:1024px){.sb-profile{align-items:flex-start;text-align:left}}
-.sb-avatar{width:48px;height:48px;border-radius:9999px;background:#fff;color:#114653;display:grid;place-items:center;font-weight:800;font-size:16px;border:2px solid rgba(255,255,255,.5);flex-shrink:0}
+.sb-avatar{width:48px;height:48px;border-radius:9999px;background:#fff;color:#6d28d9;display:grid;place-items:center;font-weight:800;font-size:16px;border:2px solid rgba(255,255,255,.5);flex-shrink:0}
 @media(min-width:1024px){.sb-avatar{width:56px;height:56px}}
 .sb-who{display:none;margin-top:10px;min-width:0;width:100%}
 @media(min-width:1024px){.sb-who{display:block}}
@@ -90,10 +90,10 @@ input,select,textarea{font-family:inherit}
 .sb-who .em{font-size:11.5px;color:rgba(255,255,255,.65);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sb-who .uid{font-size:11px;color:rgba(255,255,255,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sb-nav{margin-top:28px;display:flex;flex-direction:column;gap:6px}
-.sb-btn{display:flex;align-items:center;gap:12px;border:0;border-radius:9999px;padding:10px 12px;font-size:14px;font-weight:600;background:transparent;color:rgba(255,255,255,.85);justify-content:center;width:100%;text-align:left;cursor:pointer}
+.sb-btn{display:flex;align-items:center;gap:12px;border:0;border-radius:9999px;padding:10px 12px;font-size:14px;font-weight:600;background:transparent;color:rgba(255,255,255,.85);justify-content:center;width:100%;text-align:left;cursor:pointer;transition:background .2s ease,transform .2s ease,color .2s ease}
 @media(min-width:1024px){.sb-btn{justify-content:flex-start;padding:10px 16px}}
-.sb-btn:hover{background:rgba(255,255,255,.1)}
-.sb-btn.on{background:#fff;color:#114653;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.sb-btn:hover{background:rgba(255,255,255,.14);transform:translateX(2px)}
+.sb-btn.on{background:#fff;color:#5b21b6;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .sb-btn.cloud-on{background:#065f46;color:#d1fae5}
 .sb-btn .ic{font-size:17px;line-height:1;flex-shrink:0}
 .sb-btn .tx{display:none;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -104,38 +104,39 @@ input,select,textarea{font-family:inherit}
 .sb-bottom{margin-top:auto;padding-top:16px}
 .maincol{flex:1;min-width:0;display:flex;flex-direction:column;padding-bottom:96px}
 @media(min-width:640px){.maincol{padding-bottom:40px}}
-.topbar{display:flex;align-items:center;gap:12px;background:linear-gradient(180deg,#175d6b,#114653);color:#fff;padding:12px 16px;position:sticky;top:0;z-index:30}
+.topbar{display:flex;align-items:center;gap:12px;background:linear-gradient(180deg,#8b5cf6,#6d28d9);color:#fff;padding:12px 16px;position:sticky;top:0;z-index:30}
 @media(min-width:640px){.topbar{display:none}}
 .topbar .who{flex:1;min-width:0}
 .topbar .nm{font-size:13.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
 .topbar .nm span{font-weight:400;color:rgba(255,255,255,.6);font-size:11px}
 .topbar .em{font-size:11px;color:rgba(255,255,255,.6);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pill-btn{flex-shrink:0;border:0;border-radius:9999px;background:rgba(255,255,255,.15);color:#fff;padding:6px 12px;font-size:12px;font-weight:600}
-.pill-btn.light{background:#fff;color:#114653;font-weight:700}
-.head{padding:20px 16px 0;display:flex;flex-wrap:wrap;align-items:center;gap:12px;width:100%;max-width:1400px;margin:0 auto}
+.pill-btn.light{background:#fff;color:#5b21b6;font-weight:700}
+.head{padding:20px 16px 0;display:flex;flex-wrap:wrap;align-items:center;gap:12px;width:100%}
 @media(min-width:640px){.head{padding:20px 24px 0}}
 @media(min-width:1024px){.head{padding:20px 32px 0}}
 .head .greet{margin-right:auto;min-width:170px}
-.head h1{font-size:22px;font-weight:800;line-height:1.25;color:#114653}
+.head h1{font-size:22px;font-weight:800;line-height:1.25;color:#4c1d95}
 @media (prefers-color-scheme:dark){.head h1{color:var(--text)}}
 .head .sub{font-size:12.5px;color:var(--dim);margin-top:1px}
 .hsearch{position:relative;flex:1;min-width:190px;max-width:460px;order:3;width:100%}
 @media(min-width:640px){.hsearch{order:0;width:auto}}
 .hsearch .sic{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:14px;color:var(--dim)}
-.hsearch input{width:100%;border-radius:9999px;border:1px solid var(--border);background:var(--surface);box-shadow:0 8px 24px rgba(21,94,107,.10);padding:10px 16px 10px 38px;font-size:14.5px;color:var(--text);outline:none}
-.hsearch input:focus{border-color:#155e6b}
+.hsearch input{width:100%;border-radius:9999px;border:1px solid var(--border);background:var(--surface);box-shadow:0 8px 24px rgba(124,58,237,.12);padding:10px 16px 10px 38px;font-size:14.5px;color:var(--text);outline:none}
+.hsearch input:focus{border-color:#7c3aed}
 .add-btn{display:none}
-@media(min-width:640px){.add-btn{display:inline-flex;flex-shrink:0;border:0;border-radius:9999px;background:#155e6b;color:#fff;padding:10px 16px;font-size:13.5px;font-weight:700;box-shadow:0 6px 16px rgba(21,94,107,.35);align-items:center;gap:6px;cursor:pointer}}
-.bell-btn{position:relative;flex-shrink:0;width:40px;height:40px;border:0;border-radius:9999px;background:var(--surface);box-shadow:0 8px 24px rgba(21,94,107,.10);display:grid;place-items:center;font-size:16px;cursor:pointer}
+@media(min-width:640px){.add-btn{display:inline-flex;flex-shrink:0;border:0;border-radius:9999px;background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;padding:10px 16px;font-size:13.5px;font-weight:700;box-shadow:0 6px 16px rgba(124,58,237,.35);align-items:center;gap:6px;cursor:pointer}}
+.bell-btn{position:relative;flex-shrink:0;width:40px;height:40px;border:0;border-radius:9999px;background:var(--surface);box-shadow:0 8px 24px rgba(124,58,237,.12);display:grid;place-items:center;font-size:16px;cursor:pointer;transition:transform .2s ease}
+.bell-btn:hover{transform:translateY(-2px)}
 .bell-btn .bdg{position:absolute;top:-4px;right:-4px;background:#ef4444;color:#fff;font-size:10px;font-weight:700;border-radius:9999px;min-width:17px;height:17px;display:grid;place-items:center;padding:0 3px}
-.page{padding:0 16px;margin-top:16px;width:100%;max-width:1400px;margin-left:auto;margin-right:auto}
+.page{padding:0 16px;margin-top:16px;width:100%}
 @media(min-width:640px){.page{padding:0 24px}}
 @media(min-width:1024px){.page{padding:0 32px}}
-.sec-title{font-weight:700;font-size:15px;color:#114653}
+.sec-title{font-weight:700;font-size:15px;color:#4c1d95}
 @media (prefers-color-scheme:dark){.sec-title{color:var(--text)}}
 .ov-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
 @media(min-width:1280px){.ov-grid{grid-template-columns:repeat(4,1fr)}}
-.ov-card{border-radius:24px;background:var(--surface);box-shadow:0 10px 30px rgba(21,94,107,.10);padding:16px;display:flex;align-items:center;gap:12px;border:1px solid transparent;text-align:left;width:100%;color:var(--text)}
+.ov-card{border-radius:24px;background:var(--surface);box-shadow:0 10px 30px rgba(124,58,237,.10);padding:16px;display:flex;align-items:center;gap:12px;border:1px solid transparent;text-align:left;width:100%;color:var(--text)}
 .ov-card.warn{border-color:#fde68a}
 .ov-ic{width:44px;height:44px;border-radius:16px;display:grid;place-items:center;font-size:20px;flex-shrink:0}
 .ov-num{font-size:24px;font-weight:800;line-height:1}
@@ -144,8 +145,8 @@ input,select,textarea{font-family:inherit}
 .mini-line b{color:var(--text)}
 .chart-grid{display:grid;gap:16px;margin-top:16px}
 @media(min-width:1024px){.chart-grid{grid-template-columns:2fr 3fr}}
-.chart-card{border-radius:24px;background:var(--surface);box-shadow:0 10px 30px rgba(21,94,107,.10);padding:20px}
-.chart-card h3{font-weight:700;font-size:14.5px;color:#114653}
+.chart-card{border-radius:24px;background:var(--surface);box-shadow:0 10px 30px rgba(124,58,237,.10);padding:20px}
+.chart-card h3{font-weight:700;font-size:14.5px;color:#4c1d95}
 @media (prefers-color-scheme:dark){.chart-card h3{color:var(--text)}}
 .donut-row{display:flex;align-items:center;gap:16px;margin-top:12px;flex-wrap:wrap}
 .donut{width:132px;height:132px;border-radius:9999px;flex-shrink:0;display:grid;place-items:center}
@@ -159,7 +160,7 @@ input,select,textarea{font-family:inherit}
 .bar-row{display:flex;align-items:center;gap:12px;font-size:12.5px;margin-top:10px}
 .bar-row .lb{width:96px;flex-shrink:0;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bar-track{flex:1;height:13px;border-radius:9999px;background:var(--bg);overflow:hidden}
-.bar-fill{height:100%;border-radius:9999px;background:#155e6b}
+.bar-fill{height:100%;border-radius:9999px;background:#7c3aed}
 .status-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .status-chips span{font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:9999px}
 .recent-grid{display:grid;gap:12px;margin-top:10px}
@@ -167,7 +168,7 @@ input,select,textarea{font-family:inherit}
 .bottomnav{position:fixed;bottom:0;left:0;right:0;z-index:40;background:var(--surface);border-top:1px solid var(--border);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom)}
 @media(min-width:640px){.bottomnav{display:none}}
 .bottomnav button{position:relative;border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 7px;font-size:10.5px;font-weight:600;color:var(--dim);cursor:pointer}
-.bottomnav button.on{color:#155e6b}
+.bottomnav button.on{color:#7c3aed}
 .bottomnav .ic{font-size:19px;line-height:1}
 .bottomnav .bdg{position:absolute;top:4px;right:22%;background:#ef4444;color:#fff;font-size:9px;font-weight:700;border-radius:9999px;min-width:15px;height:15px;display:grid;place-items:center;padding:0 3px}
 .csv-m{display:inline-block}
@@ -175,10 +176,10 @@ input,select,textarea{font-family:inherit}
 
 .section{margin-top:2px}
 .search-inp,.f-inp{width:100%;border-radius:8px;border:1px solid var(--border);background:var(--surface);padding:10px 12px;font-size:15px;color:var(--text);outline:none}
-.search-inp:focus,.f-inp:focus{border-color:#155e6b}
+.search-inp:focus,.f-inp:focus{border-color:#7c3aed}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 4px}
 .chips button{flex-shrink:0;border-radius:9999px;padding:8px 14px;font-size:13px;font-weight:500;border:1px solid var(--border);background:var(--surface);color:var(--text);white-space:nowrap}
-.chips button.on{background:#155e6b;color:#fff;border-color:#155e6b}
+.chips button.on{background:#7c3aed;color:#fff;border-color:#7c3aed}
 .filter-row{display:flex;gap:8px;margin-top:10px}
 .filter-row select{flex:1;border-radius:8px;border:1px solid var(--border);background:var(--surface);padding:8px;font-size:13px;color:var(--text)}
 .cat-summary{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
@@ -186,8 +187,8 @@ input,select,textarea{font-family:inherit}
 .list-wrap{margin-top:12px;display:flex;flex-direction:column;gap:10px}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px;text-align:left;width:100%;color:var(--text)}
 .card-top{display:flex;align-items:flex-start;gap:12px;background:none;border:0;width:100%;text-align:left;color:var(--text);padding:0}
-.icon-tile{width:44px;height:44px;border-radius:12px;background:#f0fdfa;border:1px solid #ccfbf1;display:grid;place-items:center;font-size:22px;flex-shrink:0}
-@media (prefers-color-scheme:dark){.icon-tile{background:#132a26;border-color:#1d3a34}}
+.icon-tile{width:44px;height:44px;border-radius:12px;background:#f5f0ff;border:1px solid #e4dbfc;display:grid;place-items:center;font-size:22px;flex-shrink:0}
+@media (prefers-color-scheme:dark){.icon-tile{background:#241543;border-color:#38225e}}
 .card-main{flex:1;min-width:0}
 .name-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .asset-name{font-weight:700;font-size:15px}
@@ -205,7 +206,7 @@ input,select,textarea{font-family:inherit}
 @media (prefers-color-scheme:dark){.wb-green{background:#064e3b;color:#a7f3d0;border-color:#065f46}.wb-amber{background:#451a03;color:#fcd34d;border-color:#92400e}.wb-red{background:#450a0a;color:#fca5a5;border-color:#7f1d1d}.wb-gray{background:#1f2937;color:#d1d5db;border-color:#374151}}
 .card-actions{display:flex;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--border)}
 .card-actions button{border-radius:8px;font-weight:600;font-size:13px;padding:8px 12px;border:1px solid var(--border);background:var(--bg);color:var(--text)}
-.card-actions .edit{flex:1;background:rgba(21,94,107,.1);color:#114653;border-color:transparent}
+.card-actions .edit{flex:1;background:rgba(124,58,237,.1);color:#4c1d95;border-color:transparent}
 @media (prefers-color-scheme:dark){.card-actions .edit{color:#5eead4}}
 .card-actions .svc{flex:1}
 .card-actions .del{background:#fef2f2;color:#b91c1c;border-color:#fee2e2}
@@ -214,10 +215,10 @@ input,select,textarea{font-family:inherit}
 .empty .big{font-size:48px}
 .empty h3{font-weight:700;margin-top:12px;font-size:16px}
 .empty p{font-size:13px;color:var(--dim);margin-top:4px;line-height:1.6}
-.empty button{margin-top:16px;background:#155e6b;color:#fff;border:0;border-radius:9999px;padding:10px 20px;font-weight:600;font-size:14px}
+.empty button{margin-top:16px;background:#7c3aed;color:#fff;border:0;border-radius:9999px;padding:10px 20px;font-weight:600;font-size:14px}
 .alert-note{text-align:center;font-size:12px;color:#92400e;background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:8px 12px}
 @media (prefers-color-scheme:dark){.alert-note{background:#451a03;color:#fcd34d;border-color:#92400e}}
-.fab{position:fixed;bottom:84px;right:16px;z-index:40;background:#155e6b;color:#fff;border:0;border-radius:9999px;padding:14px 20px 14px 16px;box-shadow:0 10px 25px rgba(0,0,0,.3);font-weight:700;font-size:15px;display:flex;align-items:center;gap:6px}
+.fab{position:fixed;bottom:84px;right:16px;z-index:40;background:#7c3aed;color:#fff;border:0;border-radius:9999px;padding:14px 20px 14px 16px;box-shadow:0 10px 25px rgba(0,0,0,.3);font-weight:700;font-size:15px;display:flex;align-items:center;gap:6px}
 .alert-card{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left}
 .alert-card .ic{font-size:24px}
 .recent-item{border-radius:12px;background:var(--surface);border:1px solid var(--border);padding:12px 14px;display:flex;justify-content:space-between;gap:12px}
@@ -230,20 +231,21 @@ input,select,textarea{font-family:inherit}
 @media(min-width:640px){.overlay{align-items:center}}
 .sheet{background:var(--surface);color:var(--text);width:100%;max-height:92vh;overflow-y:auto;border-radius:24px 24px 0 0;padding:20px}
 @media(min-width:640px){.sheet{border-radius:24px;max-width:720px}}
+@media(min-width:640px){.sheet.form-sheet{max-width:520px;margin-left:16px;margin-right:16px}}
 .sheet-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .sheet-head h2{font-weight:700;font-size:18px}
 .x-btn{width:36px;height:36px;border-radius:9999px;background:var(--bg);border:0;display:grid;place-items:center;font-size:16px;color:var(--text);flex-shrink:0}
 .aform{margin-top:16px;display:flex;flex-direction:column;gap:14px}
 .f-lbl{display:block;font-size:13px;font-weight:500;color:var(--dim);margin-bottom:4px}
-.warr-box{border-radius:12px;background:#f0fdfa;border:1px solid #ccfbf1;padding:12px;display:flex;flex-direction:column;gap:12px}
-@media (prefers-color-scheme:dark){.warr-box{background:#0d2420;border-color:#134e4a}}
-.warr-box .t{font-size:12px;font-weight:700;color:#134e4a}
+.warr-box{border-radius:12px;background:#f5f0ff;border:1px solid #e4dbfc;padding:12px;display:flex;flex-direction:column;gap:12px}
+@media (prefers-color-scheme:dark){.warr-box{background:#221543;border-color:#5b21b6}}
+.warr-box .t{font-size:12px;font-weight:700;color:#5b21b6}
 @media (prefers-color-scheme:dark){.warr-box .t{color:#5eead4}}
-.warr-end{font-size:12px;color:#115e59}
+.warr-end{font-size:12px;color:#6d28d9}
 @media (prefers-color-scheme:dark){.warr-end{color:#99f6e4}}
 .form-err{font-size:13px;color:#dc2626;background:#fef2f2;border:1px solid #fee2e2;border-radius:8px;padding:8px 12px}
 @media (prefers-color-scheme:dark){.form-err{background:#450a0a;border-color:#7f1d1d;color:#fca5a5}}
-.btn-save{width:100%;background:#155e6b;color:#fff;border:0;border-radius:12px;padding:14px;font-weight:700;font-size:15px}
+.btn-save{width:100%;background:#7c3aed;color:#fff;border:0;border-radius:12px;padding:14px;font-weight:700;font-size:15px}
 .btn-save:disabled{opacity:.6}
 .detail-head{display:flex;gap:12px}
 .detail-head .icon-tile{width:48px;height:48px;font-size:26px}
@@ -261,7 +263,7 @@ input,select,textarea{font-family:inherit}
 .dl dd{font-weight:500}
 .dl .mono{font-family:ui-monospace,monospace;word-break:break-all}
 .detail-actions{display:flex;gap:8px;margin-top:16px}
-.detail-actions .edit{flex:1;background:#155e6b;color:#fff;border:0;border-radius:8px;padding:10px;font-weight:600;font-size:13px}
+.detail-actions .edit{flex:1;background:#7c3aed;color:#fff;border:0;border-radius:8px;padding:10px;font-weight:600;font-size:13px}
 .detail-actions .del{background:#fef2f2;color:#b91c1c;border:1px solid #fee2e2;border-radius:8px;padding:10px 16px;font-weight:600;font-size:13px}
 @media (prefers-color-scheme:dark){.detail-actions .del{background:#450a0a;color:#fca5a5;border-color:#7f1d1d}}
 .maint-item{display:flex;gap:12px;align-items:flex-start;border-radius:12px;border:1px solid var(--border);padding:10px 12px}
@@ -270,7 +272,7 @@ input,select,textarea{font-family:inherit}
 .maint-item .x{color:#ef4444;background:none;border:0;font-size:14px;padding:4px 8px}
 .maint-form{margin-top:12px;border-radius:12px;background:var(--bg);border:1px solid var(--border);padding:12px;display:flex;flex-direction:column;gap:10px}
 .maint-form .t{font-size:12px;font-weight:700}
-.btn-teal-sm{width:100%;background:#155e6b;color:#fff;border:0;border-radius:8px;padding:10px;font-weight:600;font-size:13px}
+.btn-teal-sm{width:100%;background:#7c3aed;color:#fff;border:0;border-radius:8px;padding:10px;font-weight:600;font-size:13px}
 .confirm-overlay{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.6);display:grid;place-items:center;padding:0 16px}
 .confirm-box{background:var(--surface);color:var(--text);border-radius:16px;padding:20px;width:100%;max-width:384px}
 .confirm-box h3{font-weight:700;font-size:16px}
@@ -283,7 +285,7 @@ input,select,textarea{font-family:inherit}
 .cloud-btn{flex-shrink:0;border:0;border-radius:9999px;background:rgba(255,255,255,.15);color:#fff;padding:6px 12px;font-size:12px;font-weight:600}
 .cloud-btn.on{background:#065f46;color:#d1fae5}
 .cloud-login-row{text-align:center;margin:14px auto 0}
-.cloud-login-row button{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fde68a;border-radius:9999px;padding:8px 16px;font-size:12px;font-weight:700}
+.cloud-login-row button{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#ddd6fe;border-radius:9999px;padding:8px 16px;font-size:12px;font-weight:700}
 .cloud-login-row span{display:block;margin-top:6px;font-size:11px;color:rgba(255,255,255,.55)}
 .sync-note{font-size:12px;border-radius:8px;padding:8px 12px;margin-top:10px;line-height:1.6}
 .sync-ok{background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0}
@@ -296,6 +298,47 @@ input,select,textarea{font-family:inherit}
 .btn-cloud{width:100%;background:#065f46;color:#fff;border:0;border-radius:12px;padding:13px;font-weight:700;font-size:14px}
 .btn-cloud:disabled{opacity:.6}
 .btn-ghost{width:100%;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:12px;padding:11px;font-weight:600;font-size:13px}
+/* ---------- Hero card + dashboard animations ---------- */
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(4deg)}}
+@keyframes growBar{from{width:0}}
+@keyframes drawLine{to{stroke-dashoffset:0}}
+@keyframes donutSweep{from{transform:rotate(-30deg) scale(.82);opacity:0}to{transform:rotate(0) scale(1);opacity:1}}
+.page{animation:fadeUp .38s cubic-bezier(.22,.8,.32,1) both}
+.hero{position:relative;overflow:hidden;border-radius:28px;padding:22px 20px;color:#fff;background:linear-gradient(120deg,#a78bfa 0%,#8b5cf6 45%,#7c3aed 100%);box-shadow:0 14px 34px rgba(124,58,237,.30);animation:fadeUp .45s cubic-bezier(.22,.8,.32,1) both}
+@media (prefers-color-scheme:dark){.hero{background:linear-gradient(120deg,#5b21b6 0%,#6d28d9 55%,#4c1d95 100%)}}
+.hero h2{font-size:21px;font-weight:800;line-height:1.25;position:relative;z-index:2}
+@media(min-width:640px){.hero h2{font-size:25px}}
+.hero p{font-size:13.5px;color:rgba(255,255,255,.88);margin-top:6px;line-height:1.55;position:relative;z-index:2;max-width:520px}
+.hero-btn{position:relative;z-index:2;margin-top:14px;border:0;border-radius:9999px;background:#fff;color:#6d28d9;padding:11px 20px;font-weight:800;font-size:14px;box-shadow:0 8px 20px rgba(46,16,101,.35);cursor:pointer;transition:transform .2s ease}
+.hero-btn:hover{transform:translateY(-2px)}
+.hero-shapes{position:absolute;inset:0;pointer-events:none;z-index:1}
+.hero-shapes .sh{position:absolute;animation:floaty 5.5s ease-in-out infinite}
+.hero-shapes .blob{border-radius:9999px;background:rgba(255,255,255,.16)}
+.ov-card,.chart-card,.card{transition:transform .22s ease,box-shadow .22s ease}
+.ov-card:hover,.chart-card:hover{transform:translateY(-3px);box-shadow:0 16px 38px rgba(124,58,237,.18)}
+.bar-fill{animation:growBar .9s cubic-bezier(.22,.8,.32,1) both}
+.donut{animation:donutSweep .8s cubic-bezier(.22,.8,.32,1) both}
+.line-draw{stroke-dasharray:1;stroke-dashoffset:1;animation:drawLine 1.15s .15s ease forwards}
+.line-area{animation:fadeUp 1s .4s ease both}
+@media (prefers-reduced-motion: reduce){
+.page,.hero,.bar-fill,.donut,.line-area{animation:none!important}
+.line-draw{animation:none!important;stroke-dashoffset:0!important}
+.hero-shapes .sh{animation:none!important}
+.ov-card,.chart-card,.card,.sb-btn,.bell-btn,.hero-btn{transition:none!important}
+}
+/* ---------- Bring-my-ID (cross-device) panel on the login screen ---------- */
+.bring-box{width:100%;max-width:380px;margin:14px auto 0;border-radius:20px;border:1px dashed rgba(196,181,253,.55);background:rgba(139,92,246,.14);padding:14px 16px;text-align:left}
+.bring-box .bt{font-size:13.5px;font-weight:800;color:#ede9fe}
+.bring-box .bd{font-size:12px;color:rgba(237,233,254,.78);line-height:1.6;margin-top:4px}
+.bring-box .row{display:flex;gap:8px;margin-top:10px}
+.bring-box input{flex:1;min-width:0;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);padding:10px 12px;font-size:13.5px;color:#fff;outline:none}
+.bring-box input::placeholder{color:rgba(255,255,255,.5)}
+.bring-box input:focus{border-color:#a78bfa}
+.bring-box .bb{flex-shrink:0;border:0;border-radius:10px;background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;padding:10px 14px;font-weight:800;font-size:13px}
+.bring-box .bb:disabled{opacity:.6}
+.bring-note{font-size:12px;margin-top:8px;line-height:1.55}
+.cp-note{border-radius:12px;background:rgba(139,92,246,.16);border:1px solid rgba(196,181,253,.4);padding:10px 12px;font-size:12px;line-height:1.6;color:rgba(237,233,254,.9)}
 /* ---------- Responsive grids & full-page layout ---------- */
 html,body{width:100%}
 .night{min-height:100dvh}
@@ -503,6 +546,7 @@ function currentUser(){ for (var i = 0; i < users.length; i++) if (users[i].user
 
 /* ---------------- Lantern login ---------------- */
 var loginMode = "login", loginLit = false, loginMsg = "", loginErr = "", foundId = "";
+var bringMsg = "", bringErr = "", bringBusy = false;
 function starsHTML(){ var h = ""; for (var i = 0; i < 36; i++){ var s = (i % 3) + 1; h += '<span style="width:' + s + 'px;height:' + s + 'px;left:' + ((i * 27) % 100) + '%;top:' + ((i * 13) % 55) + '%;opacity:' + (0.35 + (i % 5) * 0.12) + '"></span>'; } return h; }
 function lanternHTML(delay, size){ var sh = 28 + size * 0.4; return '<div class="lantern-wrap" style="animation-delay:' + delay + '"><div class="lan-string" style="height:' + sh + 'px"></div><div class="lan-cap"></div><div class="lantern-body" style="width:' + size + 'px;height:' + Math.round(size * 1.18) + 'px"><span class="mark">✦</span><div class="glowring"></div></div><div class="lan-cap"></div><div class="lan-tassels"><i></i><i></i><i></i></div></div>'; }
 function embersHTML(){ var h = ""; for (var i = 0; i < 18; i++){ var s = 5 + (i % 4); h += '<span class="ember" style="width:' + s + 'px;height:' + s + 'px;left:' + (8 + (i * 5) % 84) + '%;bottom:0;animation-duration:' + (2.2 + (i % 5) * 0.5) + 's;animation-delay:' + (i * 0.12) + 's"></span>'; } return h; }
@@ -529,7 +573,9 @@ function showLogin(){
     h += '<div><label class="lbl" for="rg-id">New USER ID * (3+ characters)</label><input class="inp" id="rg-id" placeholder="e.g. rudra01" autocomplete="username"></div>';
     h += '<div><label class="lbl" for="rg-email">GMAIL / EMAIL *</label><input class="inp" id="rg-email" type="email" placeholder="you@gmail.com"></div>';
     h += '<div class="grid2"><div><label class="lbl" for="rg-pw">Password *</label><input class="inp" id="rg-pw" type="password" placeholder="At least 6 characters" autocomplete="new-password"></div><div><label class="lbl" for="rg-pw2">Password again *</label><input class="inp" id="rg-pw2" type="password" placeholder="Same password" autocomplete="new-password"></div></div>';
-    h += '<button class="btn-primary" type="submit">✨ Create ID and log in</button></form>';
+    h += '<div class="cp-note">☁️ <b>One ID, every device:</b> create a <b>Cloud Password</b> below and your new ID is saved to the online database automatically — the same User ID + password will then work on any phone or computer, anywhere. On each new device, enter this <b>same Cloud Password once</b> in the “Already have an ID from another device?” box on the Log In tab. It is <b>NOT</b> your login password and <b>NOT</b> your Gmail/Firebase password — and do not forget it: without it, the encrypted online data cannot be opened.</div>';
+    h += '<div class="grid2"><div><label class="lbl" for="rg-cp">Cloud Password *</label><input class="inp" id="rg-cp" type="password" placeholder="At least 6 characters" autocomplete="new-password"></div><div><label class="lbl" for="rg-cp2">Cloud Password again *</label><input class="inp" id="rg-cp2" type="password" placeholder="Same Cloud Password" autocomplete="new-password"></div></div>';
+    h += '<button class="btn-primary" type="submit">✨ Create ID — works on every device</button></form>';
   } else if (loginMode === "gmail"){
     h += '<form class="lform" onsubmit="return doGmail(event)"><div class="gmail-hero"><div class="big">📧</div><p>Just enter your Gmail address and you will be logged in directly.<br>If it is a new Gmail, an ID will be created automatically — no password needed.</p></div>';
     h += '<div><label class="lbl" for="gm-email">GMAIL ADDRESS *</label><input class="inp" id="gm-email" type="email" placeholder="you@gmail.com"></div>';
@@ -540,7 +586,7 @@ function showLogin(){
     h += '<form class="lform" onsubmit="return doFindId(event)"><p class="desc">Forgot your User ID? Enter your account Gmail/Email and we will show you your User ID.</p>';
     h += '<div><label class="lbl" for="fi-email">GMAIL / EMAIL</label><input class="inp" id="fi-email" type="email" placeholder="you@gmail.com"></div>';
     h += '<button class="btn-amber" type="submit">🔍 Find my User ID</button>';
-    if (foundId) h += '<div class="found-id"><p style="font-size:12px;color:#fde68a">Your User ID is</p><p class="uid">' + esc(foundId) + '</p><button type="button" class="linklike" style="margin-top:8px" onclick="useFoundId()">Log in with this ID →</button></div>';
+    if (foundId) h += '<div class="found-id"><p style="font-size:12px;color:#ddd6fe">Your User ID is</p><p class="uid">' + esc(foundId) + '</p><button type="button" class="linklike" style="margin-top:8px" onclick="useFoundId()">Log in with this ID →</button></div>';
     h += '</form>';
   } else if (loginMode === "forgotPass"){
     h += '<form class="lform" onsubmit="return doReset(event)"><p class="desc">Forgot your password? If your User ID and Email match, you can set a new password.</p>';
@@ -549,15 +595,79 @@ function showLogin(){
     h += '<div><label class="lbl" for="fp-pw">New password (At least 6 characters)</label><input class="inp" id="fp-pw" type="password" placeholder="New password" autocomplete="new-password"></div>';
     h += '<button class="btn-amber" type="submit">🔑 Reset password</button></form>';
   }
-  h += '</div><div class="cloud-login-row"><button type="button" onclick="openCloud()">☁️ Online Database — Get Your Data From Everywhere</button><span id="cloudLoginNote"></span></div><p class="fineprint">🏮 The lantern system: when your login succeeds, all the lanterns flare up bright together — that is the sign you have entered successfully.</p></div></div>';
+  h += '</div>';
+  if (loginMode === "login"){
+    h += '<div class="bring-box"><p class="bt">📱 Already have an ID from another device?</p><p class="bd">You created your ID on another phone or computer? Enter the <b>Cloud Password</b> you set when you created it — your ID and all your data will come to this device, and then the same User ID + password logs you in here. One time only on this device.</p><div class="row"><input id="br-cp" type="password" placeholder="Your Cloud Password" autocomplete="off" aria-label="Cloud Password"><button type="button" class="bb" id="br-btn" onclick="doBringId()"' + (bringBusy ? " disabled" : "") + '>' + (bringBusy ? "Bringing…" : "☁️ Bring my ID") + '</button></div>';
+    if (bringMsg) h += '<p class="bring-note" style="color:#bbf7d0">' + esc(bringMsg) + '</p>';
+    if (bringErr) h += '<p class="bring-note" style="color:#fecaca">' + esc(bringErr) + '</p>';
+    h += '</div>';
+  }
+  h += '<div class="cloud-login-row"><button type="button" onclick="openCloud()">☁️ Online Database — Get Your Data From Everywhere</button><span id="cloudLoginNote"></span></div><p class="fineprint">🏮 The lantern system: when your login succeeds, all the lanterns flare up bright together — that is the sign you have entered successfully.</p></div></div>';
   setTimeout(renderSync, 0);
   $("root").innerHTML = h;
 }
 function setMode(m){ loginMode = m; loginErr = ""; foundId = ""; showLogin(); }
 function togglePw(){ var p = $("li-pw"); if (p) p.type = p.type === "password" ? "text" : "password"; }
 function celebrate(user, msg){ loginLit = true; loginMsg = msg; loginErr = ""; showLogin(); setTimeout(function(){ cur = user.userId; saveAll(); loginLit = false; loginMsg = ""; if (cloudOn()){ cloudPull().then(function(){ showApp(); }); } else { showApp(); } }, 1100); }
-function doLogin(e){ e.preventDefault(); var id = $("li-id").value.trim(); var pw = $("li-pw").value; if (!id){ loginErr = "Enter your User ID"; showLogin(); return false; } if (!pw){ loginErr = "Enter your password"; showLogin(); return false; } var u = findUser(id); if (!u){ loginErr = "User ID not found — check that the ID is correct, or create a new ID"; showLogin(); return false; } if (u.provider === "gmail" && !u.passwordHash && !u.password){ loginErr = "This account was created with Gmail — please log in with the Gmail button"; showLogin(); return false; } hashPw(pw).then(function(h){ var ok = u.passwordHash ? (h === u.passwordHash) : (pw === u.password); if (!ok){ loginErr = "Wrong password — please try again or use Forgot Password"; showLogin(); return; } if (!u.passwordHash){ u.passwordHash = h; delete u.password; saveAll(); } celebrate(u, "✨ Welcome, " + u.displayName + "! The lantern has lit up 🏮"); }); return false; }
-function doRegister(e){ e.preventDefault(); var n = $("rg-name").value.trim(); var id = $("rg-id").value.trim().toLowerCase(); var em = $("rg-email").value.trim().toLowerCase(); var pw = $("rg-pw").value; var pw2 = $("rg-pw2").value; if (!n || !id || !em || pw.length < 6){ loginErr = "Fill in all fields — password must be at least 6 characters"; showLogin(); return false; } if (!/^[a-zA-Z0-9_.-]+$/.test(id) || id.length < 3){ loginErr = "Use only letters, numbers, _ . - in the User ID (3+ characters)"; showLogin(); return false; } if (pw !== pw2){ loginErr = "The two passwords do not match"; showLogin(); return false; } if (findUser(id) || findUser(em)){ loginErr = "This User ID or Email is already taken — please choose another one"; showLogin(); return false; } hashPw(pw).then(function(h){ var u = { userId: id, email: em, displayName: n, passwordHash: h, provider: "password" }; users.push(u); saveAll(); celebrate(u, "🎉 ID created! Welcome, " + n + " — your User ID: " + id); }); return false; }
+function attemptLogin(u, pw){ hashPw(pw).then(function(h){ var ok = u.passwordHash ? (h === u.passwordHash) : (pw === u.password); if (!ok){ loginErr = "Wrong password — please try again or use Forgot Password"; showLogin(); return; } if (!u.passwordHash){ u.passwordHash = h; delete u.password; saveAll(); } celebrate(u, "✨ Welcome, " + u.displayName + "! The lantern has lit up 🏮"); }); }
+function doLogin(e){ e.preventDefault(); var id = $("li-id").value.trim(); var pw = $("li-pw").value; if (!id){ loginErr = "Enter your User ID"; showLogin(); return false; } if (!pw){ loginErr = "Enter your password"; showLogin(); return false; } var u = findUser(id);
+  if (u){ if (u.provider === "gmail" && !u.passwordHash && !u.password){ loginErr = "This account was created with Gmail — please log in with the Gmail button"; showLogin(); return false; } attemptLogin(u, pw); return false; }
+  /* Not on this device — the account may live in the online database. If
+     this device already knows the Cloud Password, pull and retry instead
+     of just erroring; otherwise point at the one-step Bring-my-ID box. */
+  if (cloudOn() && cloudPass){
+    loginErr = ""; loginMsg = "☁️ Not on this device — checking the online database for your ID…"; showLogin();
+    cloudPull().then(function(){
+      loginMsg = "";
+      var u2 = findUser(id);
+      if (u2){ attemptLogin(u2, pw); return; }
+      if (syncState === "locked"){ loginErr = "Your online data is locked — the Cloud Password saved on this device does not match the one used to protect it. Enter the correct one in 'Already have an ID from another device?' below."; }
+      else { loginErr = "User ID not found — it is not on this device and not in the online database. Check the ID, or create a new ID."; }
+      showLogin();
+    });
+    return false;
+  }
+  loginErr = "User ID not found on this device. If you created this ID on another phone or computer, use 'Already have an ID from another device?' below — enter your Cloud Password once and this same ID will work here too. Otherwise, create a new ID.";
+  showLogin(); return false;
+}
+function doBringId(){
+  var cpEl = $("br-cp"); var cp = cpEl ? cpEl.value : "";
+  if (!cp){ bringErr = "Enter your Cloud Password first — the one you set when you created your ID."; bringMsg = ""; showLogin(); return; }
+  bringBusy = true; bringErr = ""; bringMsg = "☁️ Connecting to the online database…"; showLogin();
+  setCloudPass(cp);
+  if (!cloudCfg.projectId) cloudCfg.projectId = DEFAULT_PROJECT_ID;
+  cloudCfg.enabled = true; store("inv2_cloud", cloudCfg);
+  cloudPull().then(function(got){
+    bringBusy = false;
+    if (syncState === "locked"){ bringErr = "That Cloud Password could not open the online data — it must be exactly the Cloud Password you set when you created your ID."; bringMsg = ""; showLogin(); return; }
+    if (syncState === "err"){ bringErr = "Could not reach the online database — check your internet connection and try again."; bringMsg = ""; showLogin(); return; }
+    if (!got || !users.length){ bringErr = "No accounts were found in the online database with this Cloud Password yet. Create your ID on your first device with a Cloud Password — or check that this is the same Cloud Password."; bringMsg = ""; showLogin(); return; }
+    bringErr = ""; bringMsg = "✅ Done! Your ID and data are now on this device — log in above with your usual User ID + password. You won't need to do this again on this device.";
+    showLogin();
+  });
+}
+function doRegister(e){ e.preventDefault(); var n = $("rg-name").value.trim(); var id = $("rg-id").value.trim().toLowerCase(); var em = $("rg-email").value.trim().toLowerCase(); var pw = $("rg-pw").value; var pw2 = $("rg-pw2").value; var cpEl = $("rg-cp"), cp2El = $("rg-cp2"); var cp = cpEl ? cpEl.value : ""; var cp2 = cp2El ? cp2El.value : ""; if (!n || !id || !em || pw.length < 6){ loginErr = "Fill in all fields — password must be at least 6 characters"; showLogin(); return false; } if (!/^[a-zA-Z0-9_.-]+$/.test(id) || id.length < 3){ loginErr = "Use only letters, numbers, _ . - in the User ID (3+ characters)"; showLogin(); return false; } if (pw !== pw2){ loginErr = "The two passwords do not match"; showLogin(); return false; } if (cp.length < 6){ loginErr = "Set a Cloud Password of at least 6 characters — it is what carries your ID to your other devices"; showLogin(); return false; } if (cp !== cp2){ loginErr = "The two Cloud Passwords do not match"; showLogin(); return false; }
+  /* Save the account to the online database right away, so this one ID
+     works on every device. First pull with the new Cloud Password: if
+     online data already exists under a DIFFERENT Cloud Password, stop
+     instead of overwriting it; if the ID already exists online, point
+     the user at Bring-my-ID instead of creating a duplicate. */
+  setCloudPass(cp);
+  if (!cloudCfg.projectId) cloudCfg.projectId = DEFAULT_PROJECT_ID;
+  cloudCfg.enabled = true; store("inv2_cloud", cloudCfg);
+  loginErr = ""; loginMsg = "☁️ Creating your ID and saving it online…"; showLogin();
+  cloudPull().then(function(){
+    loginMsg = "";
+    if (syncState === "locked"){ loginErr = "There is already online data protected by a different Cloud Password. If that data is yours, go to the Log In tab and use 'Already have an ID from another device?' with the correct Cloud Password."; showLogin(); return; }
+    if (findUser(id) || findUser(em)){ loginErr = "This User ID or Email already exists — if it is yours, log in, or use 'Already have an ID from another device?' on the Log In tab"; showLogin(); return; }
+    hashPw(pw).then(function(h){ var u = { userId: id, email: em, displayName: n, passwordHash: h, provider: "password" }; users.push(u); saveAll();
+      cloudPushAll().then(function(ok){
+        celebrate(u, ok ? "🎉 ID created & saved online! Welcome, " + n + " — User ID: " + id + ". This same ID now works on every device with your Cloud Password." : "🎉 ID created! Welcome, " + n + " — User ID: " + id + ". (Online save did not finish — open ☁️ Online Database and tap Sync Now.)");
+      });
+    });
+  });
+  return false;
+}
 function doGmail(e){ e.preventDefault(); var em = $("gm-email").value.trim().toLowerCase(); var nm = $("gm-name").value.trim(); if (!em || em.indexOf("@") < 0){ loginErr = "Please enter a valid Gmail address"; showLogin(); return false; } var u = null; for (var i = 0; i < users.length; i++) if (users[i].email === em) u = users[i]; var isNew = false; if (!u){ isNew = true; var base = em.split("@")[0].replace(/[^a-z0-9_.-]/g, "").slice(0, 30) || "user"; var cand = base; var n2 = 1; while (findUser(cand)){ n2++; cand = base + n2; } u = { userId: cand, email: em, displayName: nm || em.split("@")[0], passwordHash: "", provider: "gmail" }; users.push(u); saveAll(); } celebrate(u, isNew ? "🎉 New account created with Gmail! User ID: " + u.userId : "✨ Welcome via Gmail, " + u.displayName + "!"); return false; }
 function doFindId(e){ e.preventDefault(); var em = $("fi-email").value.trim().toLowerCase(); var u = null; for (var i = 0; i < users.length; i++) if (users[i].email === em) u = users[i]; if (!u){ loginErr = "No account found with this Email/Gmail"; foundId = ""; } else { loginErr = ""; foundId = u.userId; loginLit = true; } showLogin(); return false; }
 function useFoundId(){ loginMode = "login"; loginLit = false; showLogin(); var el = $("li-id"); if (el) el.value = foundId; }
@@ -575,19 +685,21 @@ function showApp(){
   var initials = u.displayName.trim().split(/s+/).map(function(w){ return w[0]; }).slice(0, 2).join("").toUpperCase();
   function navBtn(v, ic, tx){ return '<button class="sb-btn" id="nav-' + v + '" onclick="setView(\'' + v + '\')"><span class="ic">' + ic + '</span><span class="tx">' + tx + '</span>' + (v === "alerts" ? '<span class="sb-badge" id="navAlertBadge"></span>' : '') + '</button>'; }
   function bnBtn(v, ic, tx){ return '<button id="bn-' + v + '" onclick="setView(\'' + v + '\')"><span class="ic">' + ic + '</span>' + tx + (v === "alerts" ? '<span class="bdg" id="bnAlertBadge"></span>' : '') + '</button>'; }
-  var h = '<div class="app"><aside class="sidebar"><div class="sb-profile"><div class="sb-avatar">' + esc(initials) + '</div><div class="sb-who"><div class="nm">' + esc(u.displayName) + '</div><div class="em">' + esc(u.email) + '</div><div class="uid">@' + esc(u.userId) + ' • ' + (u.provider === "gmail" ? "Gmail Login" : "ID Login") + '</div></div></div>';
+  var h = '<div class="app"><aside class="sidebar"><div class="sb-profile"><div class="sb-avatar">' + esc(initials) + '</div><div class="sb-who"><div class="nm">Hi, ' + esc(u.displayName.split(" ")[0]) + '! 👋</div><div class="em">' + esc(u.email) + '</div><div class="uid">@' + esc(u.userId) + ' • ' + (u.provider === "gmail" ? "Gmail Login" : "ID Login") + '</div></div></div>';
   h += '<nav class="sb-nav">' + navBtn("dashboard", "🏠", "Dashboard") + navBtn("list", "🖥️", "Inventory") + navBtn("alerts", "🔔", "Warranty Alerts") + navBtn("service", "🔧", "Service History") + '</nav>';
   h += '<div class="sb-actions"><button class="sb-btn" id="cloudBtn" onclick="openCloud()"><span class="ic">☁️</span><span class="tx" id="cloudTx">Local only</span></button><button class="sb-btn" onclick="exportCSV()"><span class="ic">⬇</span><span class="tx">Export CSV</span></button></div>';
   h += '<div class="sb-bottom"><button class="sb-btn" onclick="doLogout()"><span class="ic">⎋</span><span class="tx">Logout</span></button></div></aside>';
   h += '<div class="maincol"><div class="topbar"><span style="font-size:20px">🏮</span><div class="who"><div class="nm">' + esc(u.displayName) + ' <span>• @' + esc(u.userId) + '</span></div><div class="em">' + esc(u.email) + '</div></div><button class="pill-btn light" onclick="openCloud()">☁️ DB</button><button class="pill-btn" onclick="doLogout()">Log Out</button></div>';
-  h += '<header class="head"><div class="greet"><h1>Welcome ' + esc(u.displayName.split(" ")[0]) + '!</h1><p class="sub">Computers • Printers • Monitors • Scanners &amp; all IT assets</p></div><div class="hsearch"><span class="sic">🔍</span><input id="hdrSearch" aria-label="Search devices" placeholder="Search devices…" value="' + esc(q) + '" oninput="setQ(this.value)"></div><button class="add-btn" onclick="openForm(0)">＋ New Device</button><button class="bell-btn" onclick="setView(\'alerts\')" aria-label="Warranty Alerts">🔔<span class="bdg" id="bellBadge"></span></button></header>';
+  h += '<header class="head"><div class="greet"><h1 id="pageTitle">Dashboard</h1><p class="sub">Computers • Printers • Monitors • Scanners &amp; all IT assets</p></div><div class="hsearch"><span class="sic">🔍</span><input id="hdrSearch" aria-label="Search devices" placeholder="Search devices…" value="' + esc(q) + '" oninput="setQ(this.value)"></div><button class="add-btn" onclick="openForm(0)">＋ New Device</button><button class="bell-btn" onclick="setView(\'alerts\')" aria-label="Warranty Alerts">🔔<span class="bdg" id="bellBadge"></span></button></header>';
   h += '<div id="mainWrap"></div></div>';
   h += '<nav class="bottomnav">' + bnBtn("dashboard", "🏠", "Home") + bnBtn("list", "🖥️", "Inventory") + bnBtn("alerts", "🔔", "Alerts") + bnBtn("service", "🔧", "Service") + '<button onclick="openCloud()"><span class="ic">☁️</span>Online DB</button></nav>';
   h += '<button class="fab" onclick="openForm(0)">＋ New Device</button></div>';
   $("root").innerHTML = h;
   updateStats(); updateMain(); renderSync();
 }
+var VIEW_TITLES = { dashboard: "Dashboard", list: "Inventory", alerts: "Warranty Alerts", service: "Service History" };
 function updateStats(){
+  var pt = $("pageTitle"); if (pt) pt.textContent = VIEW_TITLES[view] || "Dashboard";
   var n = alertAssets().length;
   ["navAlertBadge", "bnAlertBadge", "bellBadge"].forEach(function(id){ var el = $(id); if (el){ el.textContent = n; el.style.display = n > 0 ? "" : "none"; } });
   ["dashboard", "list", "alerts", "service"].forEach(function(v){
@@ -601,7 +713,7 @@ function setCat(c){ catF = c; updateMain(); }
 function setStatusF(v){ statusF = v; updateCards(); }
 function setWarrantyF(v){ warrantyF = v; updateCards(); }
 function filtered(){ var out = []; var needle = q.trim().toLowerCase(); for (var i = 0; i < assets.length; i++){ var a = assets[i]; if (needle){ var hay = [a.name, a.brand, a.model, a.serialNumber, a.assetTag, a.location, a.assignedTo, a.vendor].join(" ").toLowerCase(); if (hay.indexOf(needle) < 0) continue; } if (catF !== "All" && a.category !== catF) continue; if (statusF !== "All" && a.status !== statusF) continue; if (warrantyF !== "All" && winfo(a).status !== warrantyF) continue; out.push(a); } return out; }
-var CHARTC = ["#155e6b", "#2a9d8f", "#e9c46a", "#f4a261", "#e76f51", "#457b9d", "#8ecae6", "#6a8eae", "#90be6d", "#b56576"];
+var CHARTC = ["#7c3aed", "#a78bfa", "#f472b6", "#f59e0b", "#38bdf8", "#34d399", "#c084fc", "#fb7185", "#818cf8", "#facc15"];
 function monthlyCosts(){
   var out = []; var now = new Date();
   for (var i = 5; i >= 0; i--){
@@ -620,22 +732,49 @@ function lineChartSVG(data){
   var pts = data.map(function(d, i){ return X(i) + "," + Y(d.value); }).join(" ");
   var h = '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto" role="img" aria-label="Service cost by month chart">';
   [0.25, 0.5, 0.75, 1].forEach(function(f){ h += '<line x1="' + PL + '" x2="' + (W - PR) + '" y1="' + Y(max * f) + '" y2="' + Y(max * f) + '" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4"/>'; });
-  h += '<polygon points="' + PL + ',' + (H - PB) + ' ' + pts + ' ' + (W - PR) + ',' + (H - PB) + '" fill="#155e6b" opacity="0.10"/>';
-  h += '<polyline points="' + pts + '" fill="none" stroke="#155e6b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>';
+  h += '<polygon class="line-area" points="' + PL + ',' + (H - PB) + ' ' + pts + ' ' + (W - PR) + ',' + (H - PB) + '" fill="#7c3aed" opacity="0.10"/>';
+  h += '<polyline class="line-draw" pathLength="1" points="' + pts + '" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>';
   data.forEach(function(d, i){
-    h += '<circle cx="' + X(i) + '" cy="' + Y(d.value) + '" r="4" fill="#fff" stroke="#155e6b" stroke-width="2.5"/>';
+    h += '<circle cx="' + X(i) + '" cy="' + Y(d.value) + '" r="4" fill="#fff" stroke="#7c3aed" stroke-width="2.5"/>';
     if (d.value > 0) h += '<text x="' + X(i) + '" y="' + (Y(d.value) - 9) + '" text-anchor="middle" font-size="11" font-weight="700" fill="var(--text)">৳' + (d.value >= 1000 ? (Math.round(d.value / 100) / 10) + "k" : d.value) + '</text>';
     h += '<text x="' + X(i) + '" y="' + (H - 8) + '" text-anchor="middle" font-size="11" fill="var(--dim)">' + d.label + '</text>';
   });
   return h + '</svg>';
 }
+function greetWord(){ var hr = new Date().getHours(); return hr < 12 ? "Good Morning" : hr < 17 ? "Good Afternoon" : "Good Evening"; }
+function heroHTML(s){
+  var u = currentUser(); var first = u ? u.displayName.split(" ")[0] : "there";
+  var alerts = s.expiringSoon + s.expired;
+  var line;
+  if (!s.total) line = "Your inventory is empty — add your first computer, printer, monitor or scanner and it will show up here.";
+  else if (alerts > 0) line = "You have " + alerts + " device" + (alerts === 1 ? "" : "s") + " needing warranty attention, out of " + s.total + " devices in your inventory.";
+  else line = "All " + s.total + " devices are in good shape — no warranty needs attention right now.";
+  var h = '<section class="hero"><div class="hero-shapes"><span class="sh" style="font-size:34px;right:20px;top:10px">📊</span><span class="sh" style="font-size:25px;right:78px;top:54px;animation-delay:.8s">🪙</span><span class="sh blob" style="width:96px;height:96px;right:-26px;bottom:-38px"></span><span class="sh blob" style="width:46px;height:46px;right:128px;top:-16px;animation-delay:1.4s"></span><span class="sh" style="font-size:21px;right:38px;bottom:12px;animation-delay:2s">💜</span></div>';
+  h += '<h2>' + greetWord() + ', ' + esc(first) + '! 👋</h2><p>' + esc(line) + '</p><button class="hero-btn" onclick="openForm(0)">＋ Add New Device</button></section>';
+  return h;
+}
+function animateCounts(){
+  if (!document.querySelectorAll) return;
+  var reduce = false; try { reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch(e){}
+  var els = document.querySelectorAll(".count");
+  for (var i = 0; i < els.length; i++){
+    (function(el){
+      var target = Number(el.getAttribute("data-n")) || 0;
+      if (reduce || !window.requestAnimationFrame){ el.textContent = target; return; }
+      var t0 = null, dur = 850;
+      function tick(t){ if (!t0) t0 = t; var p = Math.min(1, Math.max(0, (t - t0) / dur)); el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))); if (p < 1) window.requestAnimationFrame(tick); }
+      window.requestAnimationFrame(tick);
+    })(els[i]);
+  }
+}
 function dashHTML(){
   var s = stats();
-  var h = '<h2 class="sec-title">Overview</h2><div class="ov-grid">';
-  h += '<div class="ov-card"><span class="ov-ic" style="background:#e2f1ec">🖥️</span><span><span class="ov-num">' + s.total + '</span><span class="ov-cap" style="display:block">Total Devices</span></span></div>';
-  h += '<div class="ov-card"><span class="ov-ic" style="background:#e5f0fb">🧑‍💻</span><span><span class="ov-num">' + s.inUse + '</span><span class="ov-cap" style="display:block">In Use / Assigned</span></span></div>';
-  h += '<div class="ov-card"><span class="ov-ic" style="background:#e8f6e9">📦</span><span><span class="ov-num">' + s.inStock + '</span><span class="ov-cap" style="display:block">Available / In Stock</span></span></div>';
-  h += '<button class="ov-card warn" onclick="setView(\'alerts\')"><span class="ov-ic" style="background:#fdf0e2">⚠️</span><span><span class="ov-num">' + (s.expiringSoon + s.expired) + '</span><span class="ov-cap" style="display:block">Warranty Alerts • ' + s.expiringSoon + ' expiring, ' + s.expired + ' expired</span></span></button>';
+  var h = heroHTML(s);
+  h += '<h2 class="sec-title" style="margin-top:20px">Overview</h2><div class="ov-grid">';
+  h += '<div class="ov-card"><span class="ov-ic" style="background:#ede9fe">🖥️</span><span><span class="ov-num count" data-n="' + s.total + '">' + s.total + '</span><span class="ov-cap" style="display:block">Total Devices</span></span></div>';
+  h += '<div class="ov-card"><span class="ov-ic" style="background:#e0f2fe">🧑‍💻</span><span><span class="ov-num count" data-n="' + s.inUse + '">' + s.inUse + '</span><span class="ov-cap" style="display:block">In Use / Assigned</span></span></div>';
+  h += '<div class="ov-card"><span class="ov-ic" style="background:#fef3c7">📦</span><span><span class="ov-num count" data-n="' + s.inStock + '">' + s.inStock + '</span><span class="ov-cap" style="display:block">Available / In Stock</span></span></div>';
+  h += '<button class="ov-card warn" onclick="setView(\'alerts\')"><span class="ov-ic" style="background:#ffe4e6">⚠️</span><span><span class="ov-num count" data-n="' + (s.expiringSoon + s.expired) + '">' + (s.expiringSoon + s.expired) + '</span><span class="ov-cap" style="display:block">Warranty Alerts • ' + s.expiringSoon + ' expiring, ' + s.expired + ' expired</span></span></button>';
   h += '</div><p class="mini-line">Under repair: <b>' + s.underRepair + '</b> • Retired: <b>' + s.retired + '</b> • Total inventory value: <b>' + fmtMoney(s.totalValue) + '</b></p>';
   if (!s.total){
     h += '<div class="empty" style="margin-top:16px"><div class="big">🖥️🖨️</div><h3>Your inventory is empty</h3><p>Add your first computer, printer, monitor or scanner — serial number, purchase date and warranty, everything in one place.</p><button onclick="openForm(0)">+ Add Device</button></div>';
@@ -657,7 +796,7 @@ function dashHTML(){
   h += '<section class="chart-card" style="margin-top:16px"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline"><h3>Service Cost vs Repairs</h3><span style="font-size:12px;color:var(--dim)">Last 6 months • from your service records</span></div>';
   h += hasCost ? '<div style="margin-top:8px">' + lineChartSVG(mc) + '</div>' : '<p style="font-size:13px;color:var(--dim);margin-top:12px;line-height:1.6">No service costs recorded in the last 6 months yet. When you add a service record with a cost (open any device → Service History), it will appear here month by month.</p>';
   h += '</section>';
-  h += '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:20px"><h3 class="sec-title">Recent Service &amp; Repairs</h3><button class="linklike" style="color:#155e6b;font-weight:600" onclick="setView(\'service\')">View all →</button></div>';
+  h += '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:20px"><h3 class="sec-title">Recent Service &amp; Repairs</h3><button class="linklike" style="color:#7c3aed;font-weight:600" onclick="setView(\'service\')">View all →</button></div>';
   var recent = logs.slice(0, 8);
   if (!recent.length) h += '<p style="font-size:13px;color:var(--dim);margin-top:8px">No service records yet. Tap any device to add its service history.</p>';
   else { h += '<div class="recent-grid">'; recent.forEach(function(l){ var an = assetById(l.assetId); h += '<div class="recent-item"><div><div class="t">' + esc(an ? an.name : "Unknown") + '</div><div class="d">' + esc(l.type) + ' • ' + fmtDate(l.date) + ' — ' + esc(l.description) + '</div></div>' + (l.cost != null ? '<div class="c">' + fmtMoney(l.cost) + '</div>' : '') + '</div>'; }); h += '</div>'; }
@@ -672,10 +811,10 @@ function serviceHTML(){
 }
 function updateMain(){
   var el = $("mainWrap"); if (!el) return;
-  if (view === "dashboard"){ el.innerHTML = '<div class="page">' + dashHTML() + '</div>'; return; }
+  if (view === "dashboard"){ el.innerHTML = '<div class="page">' + dashHTML() + '</div>'; animateCounts(); return; }
   if (view === "alerts"){ el.innerHTML = '<div class="page">' + alertsHTML() + '</div>'; return; }
   if (view === "service"){ el.innerHTML = '<div class="page">' + serviceHTML() + '</div>'; return; }
-  var s = stats(); var h = '<div class="page"><div class="section"><div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px"><h2 class="sec-title">🖥️ Inventory <span style="font-size:13px;color:var(--dim)">(' + filtered().length + ' shown)</span></h2><button class="pill-btn csv-m" style="background:#155e6b" onclick="exportCSV()">⬇ CSV</button></div>';
+  var s = stats(); var h = '<div class="page"><div class="section"><div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px"><h2 class="sec-title">🖥️ Inventory <span style="font-size:13px;color:var(--dim)">(' + filtered().length + ' shown)</span></h2><button class="pill-btn csv-m" style="background:#7c3aed" onclick="exportCSV()">⬇ CSV</button></div>';
   h += '<div class="chips">'; for (var i = 0; i < CATS.length; i++){ h += '<button class="' + (catF === CATS[i][0] ? "on" : "") + '" onclick="setCat(\'' + CATS[i][0] + '\')">' + CATS[i][1] + ' ' + CATS[i][0] + '</button>'; } h += '</div>';
   h += '<div class="filter-row"><select aria-label="Status filter" onchange="setStatusF(this.value)">' + selOpts(["All","In Use","In Stock","Under Repair","Damaged","Retired"], statusF, "All Statuses") + '</select><select aria-label="Warranty filter" onchange="setWarrantyF(this.value)">' + selOpts(["All","Active","Expiring Soon","Expired","No Warranty"], warrantyF, "All Warranties") + '</select></div>';
   var keys = Object.keys(s.byCat); if (keys.length){ h += '<div class="cat-summary">'; for (var j = 0; j < keys.length; j++) h += '<span>' + (CATI[keys[j]] || "🧩") + ' ' + esc(keys[j]) + ': ' + s.byCat[keys[j]] + '</span>'; h += '</div>'; }
@@ -709,7 +848,7 @@ function alertsHTML(){
   return h + '</div>';
 }
 /* ---------------- Modals ---------------- */
-function openModal(html){ $("modalRoot").innerHTML = '<div class="overlay" onclick="if(event.target===this)closeModal()"><div class="sheet">' + html + '</div></div>'; }
+function openModal(html, cls){ $("modalRoot").innerHTML = '<div class="overlay" onclick="if(event.target===this)closeModal()"><div class="sheet' + (cls ? " " + cls : "") + '">' + html + '</div></div>'; }
 function closeModal(){ $("modalRoot").innerHTML = ""; detailId = null; }
 /* ---------------- Online database setup (Firebase) ---------------- */
 var FIRESTORE_RULES = ["rules_version = '2';", "service cloud.firestore {", "  match /databases/{database}/documents {", "    match /inventory_store/{docId} {", "      allow read, write: if true;", "    }", "  }", "}"].join(String.fromCharCode(10));
@@ -717,7 +856,7 @@ function openCloud(){
   var h = '<div class="sheet-head"><h2>☁️ Online Database — Firebase</h2><button class="x-btn" onclick="closeModal()" aria-label="Close online database settings">✕</button></div>';
   h += '<div class="sync-note sync-off" id="cloudSyncNote"></div>';
   h += '<p style="font-size:13px;line-height:1.7;margin-top:12px">This file is <b>already linked to your Firebase project</b> — <b>Inventory Management</b> (<span style="font-family:ui-monospace,monospace">inventory-management-75f2d</span>, account <b>psd.rudra@gmail.com</b>, free Spark plan, Firestore database created). With it, this software reads and writes the <b>same data from every phone, computer and domain</b> — home, office, anywhere. <b>Your Firebase account password is NOT needed and must never be entered here</b> — only the Project ID below is used, and it is already filled in.</p>';
-  h += '<ol class="steps" style="margin-top:10px"><li><b>One thing to confirm in the Firebase Console:</b> the <span style="font-family:ui-monospace,monospace">inventory_store</span> rule below must be published for this app to read/write the database — open <b>console.firebase.google.com → Inventory Management → Build → Firestore Database → Rules</b>, paste the rules below, and click <b>Publish</b>. If it is already published there, you are done — publishing it again does no harm.</li><li>Set a <b>Cloud Password</b> below and tap <b>Connect &amp; Sync</b>. Your data is encrypted with it before upload, and login passwords are only ever stored as hashes — so Firestore never holds readable data or passwords. On every other device, open this same ☁️ panel and enter the <b>same Cloud Password</b> once — the Project ID is already in the file, nothing to paste.</li></ol>';
+  h += '<ol class="steps" style="margin-top:10px"><li><b>One thing to confirm in the Firebase Console:</b> the <span style="font-family:ui-monospace,monospace">inventory_store</span> rule below must be published for this app to read/write the database — open <b>console.firebase.google.com → Inventory Management → Build → Firestore Database → Rules</b>, paste the rules below, and click <b>Publish</b>. If it is already published there, you are done — publishing it again does no harm.</li><li>Set a <b>Cloud Password</b> below and tap <b>Connect &amp; Sync</b>. Your data is encrypted with it before upload, and login passwords are only ever stored as hashes — so Firestore never holds readable data or passwords. <b>Creating a new ID now asks for a Cloud Password and uploads the account automatically</b>, and on a new device the Log In tab has an <b>“Already have an ID from another device?”</b> box — enter the same Cloud Password there once and your ID and data arrive. The Project ID is already in the file, nothing to paste.</li></ol>';
   h += '<div style="margin-top:12px">' + fLbl("Firestore rules — paste this once in Firestore → Rules") + '<textarea class="sql-box" id="cloud-sql" readonly>' + esc(FIRESTORE_RULES) + '</textarea><button type="button" class="btn-ghost" style="margin-top:8px" onclick="copyCloudSql()">📋 Copy Rules</button></div>';
   h += '<div style="margin-top:12px"><div>' + fLbl("Firebase Project ID") + fInp("cloud-project", cloudCfg.projectId, "inventory-management-75f2d") + '</div>';
   h += '<div style="margin-top:10px">' + fLbl("CLOUD PASSWORD — encrypts your data; use the same one on every device") + '<input class="f-inp" id="cloud-pass" type="password" placeholder="' + (cloudPass ? "•••••••• — set on this device (type only to change it)" : "Choose a Cloud Password") + '"></div></div>';
@@ -770,7 +909,7 @@ function openForm(id){
   h += '<div class="grid2"><div>' + fLbl("Assigned To") + fInp("f-assigned", v.assignedTo, "Name of the user") + '</div><div>' + fLbl("Department") + fInp("f-dept", v.department, "Accounts / HR") + '</div></div>';
   h += '<div>' + fLbl("Notes") + '<textarea class="f-inp" id="f-notes" rows="2" placeholder="Additional information…">' + esc(v.notes) + '</textarea></div>';
   h += '<p class="form-err" id="f-err" style="display:none"></p><button class="btn-save" type="submit">' + (a ? "Update" : "✓ Add Device") + '</button></form>';
-  openModal(h); warrPreview();
+  openModal(h, "form-sheet"); warrPreview();
 }
 function warrPreview(){ var pd = $("f-pdate"), wm = $("f-warr"), out = $("f-warrend"); if (!pd || !out) return; if (!pd.value){ out.textContent = ""; return; } var end = addMonths(pd.value, Number(wm.value) || 0); var d = new Date(end + "T00:00:00"); out.innerHTML = "Warranty ends: <b>" + d.toLocaleDateString("en-US", { day: "numeric", month: "long", year: "numeric" }) + "</b>"; }
 function saveForm(e, id){ e.preventDefault(); var name = $("f-name").value.trim(); var pdate = $("f-pdate").value; var err = $("f-err"); if (!name){ err.textContent = "Device name is required"; err.style.display = "block"; return false; } if (!pdate){ err.textContent = "Purchase date is required"; err.style.display = "block"; return false; } var price = $("f-price").value === "" ? null : Number($("f-price").value); var data = { name: name, category: $("f-cat").value, status: $("f-status").value, brand: $("f-brand").value.trim(), model: $("f-model").value.trim(), serialNumber: $("f-serial").value.trim(), assetTag: $("f-tag").value.trim(), purchaseDate: pdate, warrantyMonths: Number($("f-warr").value) || 0, purchasePrice: price, vendor: $("f-vendor").value.trim(), location: $("f-loc").value.trim(), condition: $("f-cond").value, assignedTo: $("f-assigned").value.trim(), department: $("f-dept").value.trim(), notes: $("f-notes").value.trim() }; if (id){ var a = assetById(id); for (var k in data) a[k] = data[k]; } else { data.id = nextId(assets); assets.unshift(data); } saveAll(); closeModal(); updateStats(); updateMain(); return false; }
